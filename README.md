@@ -32,16 +32,16 @@ Módulos: Administración de sistemas operativos · Bases de datos · Programaci
 
 ### Certificaciones
 
-| Certificación | Entidad | Fecha | Credencial |
-|---|---|---|---|
-| CCNA: Introducción a las redes | Cisco Networking Academy | Junio 2026 | [Ver insignia](ENLACE_CISCO) |
-| AWS Academy Graduate – Cloud Foundations | Amazon Web Services | [Fecha] | [Ver insignia](ENLACE_AWS) |
+| Certificación | Entidad | Fecha |
+|---|---|---|
+| CCNA: Introducción a las redes | Cisco Networking Academy | Junio 2026 |
+| AWS Academy Graduate – Cloud Foundations | Amazon Web Services | Diciembre 2026 |
 
 ### Cursos
 
-| Curso | Entidad | Fecha | Certificado |
-|---|---|---|---|
-| AI Fluency: Framework and Foundations | Anthropic (Claude Academy) | Diciembre 2026 | [Ver insignia](ENLACE_CLAUDE) |
+| Curso | Entidad | Fecha |
+|---|---|---|
+| AI Fluency: Framework and Foundations | Anthropic (Claude Academy) | Diciembre 2026 |
 
 ## 💼 Experiencia
 
