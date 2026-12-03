@@ -19,19 +19,29 @@ Estudiante de **2º de ASIR** en el CIPFP Mislata (Valencia), con formación enf
 - **Redes:** configuración de redes Cisco
 - **Cloud:** fundamentos de AWS
 - **Virtualización** de equipos y servidores
-- **Programación:** Python, HTML, Css, JavaScript
+- **Programación:** Python
 
 ## 🎓 Formación
 
 **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**
-CIPFP Mislata · 2025 – 2027 (finalización prevista: junio 2027)
+CIPFP Mislata · Finalización prevista: junio 2027
 
 Módulos: Administración de sistemas operativos · Bases de datos · Programación · Implantación de aplicaciones web · Seguridad y alta disponibilidad · Servicios de red e Internet
 
-## 📜 Certificaciones
+## 📜 Certificaciones y cursos
 
-- **CCNA: Introducción a las redes**, Cisco Networking Academy (junio 2026)
-- **AWS Academy Graduate – Cloud Foundations**, Amazon Web Services
+### Certificaciones
+
+| Certificación | Entidad | Fecha | Credencial |
+|---|---|---|---|
+| CCNA: Introducción a las redes | Cisco Networking Academy | Junio 2026 | [Ver insignia](ENLACE_CISCO) |
+| AWS Academy Graduate – Cloud Foundations | Amazon Web Services | [Fecha] | [Ver insignia](ENLACE_AWS) |
+
+### Cursos
+
+| Curso | Entidad | Fecha | Certificado |
+|---|---|---|---|
+| AI Fluency: Framework and Foundations | Anthropic (Claude Academy) | Diciembre 2026 | [Ver insignia](ENLACE_CLAUDE) |
 
 ## 💼 Experiencia
 
