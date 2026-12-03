@@ -24,7 +24,7 @@ Estudiante de **2º de ASIR** en el CIPFP Mislata (Valencia), con formación enf
 ## 🎓 Formación
 
 **Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR)**
-CIPFP Mislata · 2023 – 2027 (finalización prevista: junio 2027)
+CIPFP Mislata · 2025 – 2027 (finalización prevista: junio 2027)
 
 Módulos: Administración de sistemas operativos · Bases de datos · Programación · Implantación de aplicaciones web · Seguridad y alta disponibilidad · Servicios de red e Internet
 
