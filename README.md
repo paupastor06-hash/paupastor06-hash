@@ -127,6 +127,7 @@ idiomas:
 | 🏅 | **CCNA: Introducción a las redes** | Cisco Networking Academy | Junio 2026 |
 | ☁️ | **AWS Academy Graduate – Cloud Foundations** | Amazon Web Services | [Fecha] |
 | 🤖 | **AI Fluency: Framework and Foundations** | Anthropic (Claude Academy) | Diciembre 2026 |
+| ⚖️ | **AI Capabilities and Limitations** | Anthropic (Claude Academy) | Diciembre 2026 |
 
 </div>
 
